@@ -1,3 +1,9 @@
+## Table of Contents
+- [Robot Characteristics](#Robot-Characteristics)
+- [Subscribers](#Subscribers)
+- [Services](#Services)
+- [Publishers](#Publishers)
+
 # Robot Characteristics
 
 The robot base is 0.4m long and 0.2m wide.
