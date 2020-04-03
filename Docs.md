@@ -1,0 +1,35 @@
+# Robot Characteristics
+
+The robot base is 0.4m long and 0.2m wide.
+
+The robot is [Ackermann steered](https://en.wikipedia.org/wiki/Ackermann_steering_geometry). Each axle is 0.26m in length and the distance between axles is 0.3m. The center of the pair of axles is the center of the robot.
+
+# Subscribers
+
+## Control
+
+You can control the robot by publishing to `/sim/control` using the [`swc_msgs/Control.msg`](https://github.com/SoonerRobotics/SCR-SWC-20/blob/master/swc_ws/src/swc_msgs/msg/Control.msg) message.
+
+# Services
+
+## Waypoints
+
+You can request the list of waypoints (as GPS coordinates) at `/sim/waypoints` using the [`swc_msgs/Waypoints.srv`](https://github.com/SoonerRobotics/SCR-SWC-20/blob/master/swc_ws/src/swc_msgs/srv/Waypoints.srv) message.
+
+# Publishers
+
+## GPS
+
+The GPS is published to `/sim/gps` and uses the [`swc_msgs/Gps.msg`](https://github.com/SoonerRobotics/SCR-SWC-20/blob/master/swc_ws/src/swc_msgs/msg/Gps.msg) message. The GPS sensor is located at the center of the back axle. It is updated at 10 Hz.
+
+## IMU
+
+The IMU is published to `/sim/imu` and uses the [`sensor_msgs/Imu.msg`](http://docs.ros.org/api/sensor_msgs/html/msg/Imu.html) message. The IMU sensor is located at the center of the back axle. It is updated at 10 Hz.
+
+## LIDAR
+
+The LIDAR is published to `/scan` and uses the [`sensor_msgs\LaserScan.msg`](http://docs.ros.org/melodic/api/sensor_msgs/html/msg/LaserScan.html) message. The LIDAR is located at the center of the front axle. It is updated at 5(?) Hz.
+
+## Camera
+
+The Camera is published to `/sim/image/compressed` and uses the [`sensor_msgs\Image.msg`](http://docs.ros.org/melodic/api/sensor_msgs/html/msg/Image.html) message. The Camera is located at the center of the front axle. It is updated at ~60 Hz (can depend on your computer's performance).
