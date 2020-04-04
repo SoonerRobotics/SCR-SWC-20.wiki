@@ -21,7 +21,7 @@ If you have any issues, please check the [FAQ](FAQ). If you cannot find your iss
 - Extract the zip wherever you would like. If you are using Ubuntu, run the following to mark the simulator as an executable: ```sudo chmod +x SCRSWC20.x86_64```
 
 - Run the simulator. You will likely get an error saying that there was an error loading the config files. Change the root directory at the top of the simulator window to wherever the root of your cloned repo is. If you are using WSL, you can use the WSL UNC path. For example `\\wsl$\Ubuntu-18.04\home\<user>\SCR-SWC-20` would work if you cloned the repo into your user directory.
-- If it was able to read the config file, it should now say it is waiting for ROS Bridge
+- Click Reload. If it was able to read the config file, it should now say it is waiting for ROS Bridge
 
 # 4. Running your code in the simulator
 - To connect the simulator to your ROS code, all you have to do is launch the rosbridge_websocket along with your code. An example of this is the `swc_example.launch` launch file in `swc_ws/swc_example/launch`.
