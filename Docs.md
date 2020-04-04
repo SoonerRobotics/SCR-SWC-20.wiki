@@ -26,15 +26,15 @@ You can request the list of waypoints (as GPS coordinates) at `/sim/waypoints` u
 
 ## GPS
 
-The GPS is published to `/sim/gps` and uses the [`swc_msgs/Gps.msg`](https://github.com/SoonerRobotics/SCR-SWC-20/blob/master/swc_ws/src/swc_msgs/msg/Gps.msg) message. The GPS sensor is located at the center of the back axle. It is updated at 10 Hz.
+The GPS is published to `/sim/gps` and uses the [`swc_msgs/Gps.msg`](https://github.com/SoonerRobotics/SCR-SWC-20/blob/master/swc_ws/src/swc_msgs/msg/Gps.msg) message. The GPS sensor is located at the center of the back axle. It is updated at ~10 Hz.
 
 ## IMU
 
-The IMU is published to `/sim/imu` and uses the [`sensor_msgs/Imu.msg`](http://docs.ros.org/api/sensor_msgs/html/msg/Imu.html) message. The IMU sensor is located at the center of the back axle. It is updated at 10 Hz.
+The IMU is published to `/sim/imu` and uses the [`sensor_msgs/Imu.msg`](http://docs.ros.org/api/sensor_msgs/html/msg/Imu.html) message. The IMU sensor is located at the center of the back axle. It is updated at ~25 Hz.
 
 ## LIDAR
 
-The LIDAR is published to `/scan` and uses the [`sensor_msgs\LaserScan.msg`](http://docs.ros.org/melodic/api/sensor_msgs/html/msg/LaserScan.html) message. The LIDAR is located at the center of the front axle. It is updated at 5(?) Hz.
+The LIDAR is published to `/scan` and uses the [`sensor_msgs\LaserScan.msg`](http://docs.ros.org/melodic/api/sensor_msgs/html/msg/LaserScan.html) message. The LIDAR is located at the center of the front axle. It is updated at ~10 Hz.
 
 ## Camera
 
