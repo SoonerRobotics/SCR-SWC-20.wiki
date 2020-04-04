@@ -34,7 +34,7 @@ The IMU is published to `/sim/imu` and uses the [`sensor_msgs/Imu.msg`](http://d
 
 ## LIDAR
 
-The LIDAR is published to `/scan` and uses the [`sensor_msgs\LaserScan.msg`](http://docs.ros.org/melodic/api/sensor_msgs/html/msg/LaserScan.html) message. The LIDAR is located at the center of the front axle. It is updated at ~10 Hz.
+The LIDAR is published to `/scan` and uses the [`sensor_msgs/LaserScan.msg`](http://docs.ros.org/melodic/api/sensor_msgs/html/msg/LaserScan.html) message. The LIDAR is located at the center of the front axle. It is updated at ~10 Hz.
 
 ## Camera
 
