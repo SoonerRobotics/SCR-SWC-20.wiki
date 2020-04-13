@@ -38,4 +38,12 @@ The LIDAR is published to `/scan` and uses the [`sensor_msgs/LaserScan.msg`](htt
 
 ## Camera
 
-The Camera is published to `/sim/image/compressed` and uses the [`sensor_msgs\Image.msg`](http://docs.ros.org/melodic/api/sensor_msgs/html/msg/Image.html) message. The Camera is located at the center of the front axle. It is updated at ~60 Hz (can depend on your computer's performance).
+The Camera is published to `/sim/image/compressed` and uses the [`sensor_msgs/Image.msg`](http://docs.ros.org/melodic/api/sensor_msgs/html/msg/Image.html) message. The Camera is located at the center of the front axle. It is updated at ~60 Hz (can depend on your computer's performance).
+
+## Velocity
+
+Velocity updates are published to `/sim/velocity` and uses the [`std_msgs/Float32`](http://docs.ros.org/melodic/api/std_msgs/html/msg/Float32.html) message type.
+
+## Bump Sensor
+
+The robot is equipped with a bump sensor on the front of the chassis. The bump sensor's status is published on `/sim/bumper` and uses the [`std_msgs/Bool`](http://docs.ros.org/melodic/api/std_msgs/html/msg/Bool.html) message type
