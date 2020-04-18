@@ -48,4 +48,6 @@ Velocity updates are published to `/sim/velocity` and uses the [`std_msgs/Float3
 
 ## Bump Sensor
 
-The robot is equipped with a bump sensor on the front of the chassis. The bump sensor's status is published on `/sim/bumper` and uses the [`std_msgs/Bool`](http://docs.ros.org/melodic/api/std_msgs/html/msg/Bool.html) message type
+The robot is equipped with a bump sensor on the front of the chassis. The bump sensor's status is published on `/sim/bumper` and uses the [`std_msgs/Bool`](http://docs.ros.org/melodic/api/std_msgs/html/msg/Bool.html) message type.
+
+A message with `true` is sent when the bumper is pressed in. A message with `false` is sent when the bumper is relaxed.
