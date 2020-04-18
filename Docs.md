@@ -36,6 +36,8 @@ The IMU is published to `/sim/imu` and uses the [`sensor_msgs/Imu.msg`](http://d
 
 The LIDAR is published to `/scan` and uses the [`sensor_msgs/LaserScan.msg`](http://docs.ros.org/melodic/api/sensor_msgs/html/msg/LaserScan.html) message. The LIDAR is located at the center of the front axle. It is updated at ~10 Hz.
 
+The ranges array starts with the LIDAR distance in front of the robot and continues CCW. There are 360 total samples. The minimum distance is 0.12m and the max is 10m.
+
 ## Camera
 
 The Camera is published to `/sim/image/compressed` and uses the [`sensor_msgs/Image.msg`](http://docs.ros.org/melodic/api/sensor_msgs/html/msg/Image.html) message. The Camera is located at the center of the front axle. It is updated at ~60 Hz (can depend on your computer's performance).
